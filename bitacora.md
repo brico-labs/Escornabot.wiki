@@ -7,3 +7,4 @@ Caderno de bitácora
   * __Semana 2014.29__ @caligari amplía o código para gardar o programa de movementos na EEPROM: a vacaloura ten memoria logo de interromper a electricidade.
   * __Semana 2014.30__ @procastino cambia a interfaz dos botóns de 6 entradas dixitais a 1 entrada analóxica: conséguese liberdade de pins para máis cousas.
   * __Semana 2014.30__ @caligari programa a nova interfaz analóxica dos botóns e engade a opción de executar os movementos dende o punto do vista do neno en vez da propia vacaloura.
+  * __Semana 2014.34__ @caligari refactoriza o código Arduino para que o programa sexa modular e orientado a obxetos.
