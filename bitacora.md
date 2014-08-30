@@ -8,4 +8,4 @@ Caderno de bitácora
   * __Semana 2014.30__ @procastino cambia a interfaz dos botóns de 6 entradas dixitais a 1 entrada analóxica: conséguese liberdade de pins para máis cousas.
   * __Semana 2014.30__ @caligari programa a nova interfaz analóxica dos botóns e engade a opción de executar os movementos dende o punto do vista do neno en vez da propia vacaloura.
   * __Semana 2014.34__ @caligari refactoriza o código Arduino para que o programa sexa modular e orientado a obxetos.
-  * __Semana 2014.35__ @procastino e @caligari proban e arranxan o novo código modular no desenvolvido ata agora. Búscanse solucións ao problema das distintas velocidades da tracción nas rodas.
+  * __Semana 2014.35__ @procastino e @caligari proban e arranxan o novo código modular no desenvolvido ata agora. Nova [versión 0.2](https://github.com/brico-labs/Vacalourabot/releases/tag/v0.2).
