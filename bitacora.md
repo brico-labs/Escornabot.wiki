@@ -9,3 +9,4 @@ Caderno de bitácora
   * __Semana 2014.30__ @caligari programa a nova interfaz analóxica dos botóns e engade a opción de executar os movementos dende o punto do vista do neno en vez da propia vacaloura.
   * __Semana 2014.34__ @caligari refactoriza o código Arduino para que o programa sexa modular e orientado a obxetos.
   * __Semana 2014.35__ @procastino e @caligari proban e arranxan o novo código modular no desenvolvido ata agora. Nova [versión 0.2](https://github.com/brico-labs/Vacalourabot/releases/tag/v0.2).
+  * __Semana 2014.36__ @procastino constrúe a segunda Vacalourabot cun novo modelo de chasis impreso. @milobb arranca literalmente os servos hackeados do seu segue-liñas para unha nova engine da Vacalourabot. @caligari corrixe o código para que funcione a botoneira analóxica.
