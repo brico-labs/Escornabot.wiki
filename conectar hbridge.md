@@ -15,9 +15,11 @@ A _ponte 'H' ([H-Bridge][HBR01])_ usa 6 conexións de Arduino para o control de 
 
 ## Pins no Arduino
 
-No Arduino pódense conectar as liñas 'IN' en calquera pin de saída e as liñas 'EN' en pins de saída PWM (para escritura analóxica que varían a velocidade). Os pins PWM depende do modelo de Arduino (consultar na [páxina do modelo][ARD01] concreto) ainda que típicamente son os pins 3, 5, 6, 9, 10 e 11.
+No Arduino, as liñas 'IN' pódense conectar en calquera pin de saída. As liñas 'EN' débense conectar en pins de saída PWM (_Pulse Width Modulation_).
 
-Esta podería ser unha correspondencia de conexións válida (a que seguimos no código cos valores predeterminados):
+A localización dos pins PWM depende do modelo de Arduino (consultar nos modelos da [páxina oficial][ARD01] concreto) ainda que típicamente son os pins 3, 5, 6, 9, 10 e 11.
+
+Esta podería ser unha correspondencia de conexións válida (de feito é a que seguimos no código cos valores predeterminados):
 
 | Pin Arduino | Pin H-Bridge |
 |:-----------:|:------------:|
