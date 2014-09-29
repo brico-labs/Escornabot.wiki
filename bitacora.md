@@ -10,3 +10,5 @@ Caderno de bitácora
   * __Semana 2014.34__ @caligari refactoriza o código Arduino para que o programa sexa modular e orientado a obxetos.
   * __Semana 2014.35__ @procastino e @caligari proban e arranxan o novo código modular no desenvolvido ata agora. Nova [versión 0.2](https://github.com/brico-labs/Vacalourabot/releases/tag/v0.2).
   * __Semana 2014.36__ @procastino constrúe a segunda Vacalourabot cun novo modelo de chasis impreso. @milobb arranca literalmente os servos hackeados do seu segue-liñas para unha nova engine da Vacalourabot. @caligari corrixe o código para que funcione a botoneira analóxica.
+  * __Semana 2014.38__ @xoan e @procastino conseguen montar e testar con éxito os motores paso a paso que aportan precisión nos movementos.
+  * __Semana 2014.39__ @xoan crea un novo deseño de chasis para imprimir: a protoloura. @caligari e @procastino programan a _EngineSteppers_ e nace o [primeiro prototipo operativo ao 100%](http://vimeo.com/107309181).
