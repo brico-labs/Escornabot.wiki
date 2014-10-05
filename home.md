@@ -1,7 +1,7 @@
-Documentación Vacalourabot
-==========================
+Documentación Escornabot
+========================
 
-Este vai ser o sitio de documentación para o [proxecto Vacalourabot][VAC01].
+Este vai ser o sitio de documentación para o [proxecto Escornabot][ESC01].
 
 * [Caderno de bitácora][BIT01]
 
@@ -10,7 +10,7 @@ Este vai ser o sitio de documentación para o [proxecto Vacalourabot][VAC01].
 * [Axustar a lectura dos botóns por entrada analóxica][BOT01]
 * [Conectar os motores H-Bridge ao Arduino][hbr01]
 
-[VAC01]: https://github.com/brico-labs/vacalourabot
+[ESC01]: https://github.com/brico-labs/Escornabot
 [BIT01]: bitacora
 [BOT01]: axuste-botons-analoxica
 [HBR01]: conectar-hbridge

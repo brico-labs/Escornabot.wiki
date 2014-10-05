@@ -2,7 +2,9 @@
 
 ## Pins no controlador dos motores
 
-A _ponte 'H' ([H-Bridge][HBR01])_ usa 6 conexións de Arduino para o control de 2 motores sinxelos de 2 fases. As conexións marcadas no chip H-Bridge teñen as seguintes funcións:
+A _ponte 'H' ([H-Bridge][HBR01])_ usa 6 conexións de Arduino para o control de
+2 motores sinxelos de 2 fases. As conexións marcadas no chip H-Bridge teñen as
+seguintes funcións:
 
 | Pin | Función                                |
 |:---:|:---------------------------------------|
@@ -17,11 +19,15 @@ A _ponte 'H' ([H-Bridge][HBR01])_ usa 6 conexións de Arduino para o control de 
 
 ## Pins no Arduino
 
-No Arduino, as liñas 'IN' pódense conectar en calquera pin de saída. As liñas 'EN' débense conectar en pins de saída PWM (_Pulse Width Modulation_).
+No Arduino, as liñas 'IN' pódense conectar en calquera pin de saída. As liñas
+'EN' débense conectar en pins de saída PWM (_Pulse Width Modulation_).
 
-A localización dos pins PWM depende do modelo de Arduino (consultar nos modelos da [páxina oficial][ARD01] concreto) ainda que típicamente son os pins 3, 5, 6, 9, 10 e 11.
+A localización dos pins PWM depende do modelo de Arduino (consultar nos
+modelos da [páxina oficial][ARD01] concreto) ainda que típicamente son os pins
+3, 5, 6, 9, 10 e 11.
 
-Esta podería ser unha correspondencia de conexións válida (de feito é a que seguimos no código cos valores predeterminados):
+Esta podería ser unha correspondencia de conexións válida (de feito é a que
+seguimos no código cos valores predeterminados):
 
 | Pin Arduino | Pin H-Bridge |
 |:-----------:|:------------:|
