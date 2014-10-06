@@ -3,8 +3,8 @@
 ## Pins no controlador dos motores
 
 A _ponte 'H' ([H-Bridge][HBR01])_ usa 6 conexións de Arduino para o control de
-2 motores sinxelos de 2 fases. As conexións marcadas no chip H-Bridge teñen as
-seguintes funcións:
+2 motores sinxelos de corrente continua. As conexións marcadas no chip H-Bridge 
+teñen as seguintes funcións:
 
 | Pin | Función                                |
 |:---:|:---------------------------------------|
