@@ -101,4 +101,57 @@ Ten en conta tamén a capacidade da memoria EEPROM do Arduino se queres que o
 programa se garde entre apagados do Escornabot.
 
 
+### Pausa despois de executar un movemento
+
+Para marcar os pasos do programa pódese facer unha pequena pausa logo de cada
+movemento e así deixar claro, especialmente cando se executa o mesmo movemento
+seguido, que foron 2 ordes de movemento (pasos).
+
+```
+// milliseconds to pause after every movement
+#define AFTER_MOVEMENT_PAUSE 300 
+```
+
+Por defecto vén configurado con 300 milisegundos de pausa. Pódese usar o valor 0
+para que non se faga pausa.
+
+
+### Tempo mínimo para a pulsación de botón
+
+Para considerar un botón como pulsado é necesario que o fluxo de corrente estea
+activo durante un pequeno intre. De non facelo así, prodúcese un efecto de moita
+sensibilidade nas pulsacións do botón, mesmo as interferencias a nivel eléctrico
+poderían facer que o botón fora activado sen ter sido pulsado.
+
+```
+// milliseconds after a button is considered as pressed
+#define BUTTON_MIN_PRESSED 30
+```
+
+Por defecto vén configurado con 30 milisegundos. Non deberías ter que reconfigurar
+esta opción se usas as botoneiras propostas.
+
+
+### Zoador de tonos simples
+
+Un zoador permite que o _Escornabot_ emita sons de tonos simples cando se producen 
+[os distintos eventos][EVE01].
+
+Para activalo é preciso configurar a variable _USE_BUZZER_ a _true_ (_false_ para
+desactivar) e especificar coa variable _BUZZER_PIN_ a saída do Arduino ao que está
+conectado físicamente.
+
+```
+// buzzer
+#define USE_BUZZER true
+#define BUZZER_PIN 10
+```
+
+Lembra que a saída Arduino para un zoador ten que ser de _[tipo PWM][PWM01]_, típicamente 
+as saídas dixitais 3, 5, 6, 9, 10 e 11.
+
+
+
 [SKE01]: sketch-arduino
+[EVE01]: eventos-de-cambio-de-estado
+[PWM01]: http://arduino.cc/en/pmwiki.php?n=Tutorial/SecretsOfArduinoPWM
