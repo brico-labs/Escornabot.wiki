@@ -11,13 +11,14 @@ Este vai ser o sitio de documentación para o [proxecto Escornabot][ESC01].
 
 * [Axustar a lectura dos botóns por entrada analóxica][BOT01]
 * [Conectar os motores H-Bridge ao Arduino][HBR01]
-* [Configurar, compilar e cargar o programa en Arduino][SKE01]
+* [Descargar e compilar o firmware para Arduino][SKE01]
+* [Configurar as opcións hardware no código][CON01]
 
-[ESC01]: https://github.com/brico-labs/Escornabot
 [BIT01]: bitacora
-[BRI01]: http://bricolabs.cc/wiki/index.php?title=Escornabot
-[LIS01]: https://groups.google.com/forum/?hl=en#!aboutgroup/escornabot
 [BOT01]: axuste-botons-analoxica
+[BRI01]: http://bricolabs.cc/wiki/index.php?title=Escornabot
+[CON01]: https://github.com/brico-labs/Escornabot/wiki/configuraci%C3%B3n-na-compilaci%C3%B3n-de-c%C3%B3digo
+[ESC01]: https://github.com/brico-labs/Escornabot
 [HBR01]: conectar-hbridge
+[LIS01]: https://groups.google.com/forum/?hl=en#!aboutgroup/escornabot
 [SKE01]: sketch-arduino
-
