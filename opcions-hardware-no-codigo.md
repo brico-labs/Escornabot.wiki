@@ -13,7 +13,7 @@ desenvolvemento dun xeito ordeado.
 Pódense habilitar ou deshabilitar certas características dependendo da
 construcción ou límites que se lle queran poñer. Lembra que __se cambias algún
 compoñente de hardware ou o conexionado terás que revisar de novo a
-configuración e [subir o novo _sketch_ compilado__ ao teu Escornabot][SUB01].
+configuración e [subir o novo _sketch_ compilado ao teu Escornabot][SUB01]__.
 
 Para obter o código fonte, preparar a contorna para compilar o código e cargar
 o programa ao Arduino do Escornabot, revisa 
