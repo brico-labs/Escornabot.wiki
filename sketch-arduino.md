@@ -57,8 +57,28 @@ ligazóns simbólicas terás que copiar o primeiro directorio 'Arduino' e
 renomealo a 'Escornabot' dentro de 'sketchbook'.
 
 
+## Compilación e carga no Arduino
+
+Se tes seguido as instruccións, arranca o Arduino IDE (péchao primeiro se xa o 
+tiñas aberto) e na opción de menú _File > Sketchbook_ aparecerá o -sketch
+Escornabot_ que abrirá en solapas todos of ficheiros de código.
+
+![Apertura por sketchbook][SKE01]
+
+Para **compilar e cargar** o código no Arduino:
+
+ 1. Asegúrate de que o tes conectado ao PC e escolle o porto de conexión en 
+    **_Tools > Serial Port_**.
+ 2. Selecciona a placa Arduino que leva o teu Escornabot en **_Tools > Board_** 
+    (probablemente _Arduino Pro Mini 5V ATmega328_).
+ 3. Compila e carga o firmware en **_File > Upload_**.
+
+![Compilacióne e carga en Arduino][SKE02]
+
 
 [ZIP01]: #
 [ARD01]: http://www.arduino.cc/download
 [SWL01]: http://gl.wikipedia.org/Software_Libre
 [GIT01]: http://github.com/brico-labs/Escornabot
+[SKE01]: https://farm8.staticflickr.com/7536/15043988164_e1ca5d4210_z.jpg
+[SKE02]: https://farm8.staticflickr.com/7536/15478579458_15372b7d01_z.jpg
