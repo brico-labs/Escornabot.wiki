@@ -1,7 +1,7 @@
 Documentación Escornabot
 ========================
 
-Este vai ser o sitio de documentación para o [proxecto Escornabot][ESC01].
+Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01].
 
 * [Caderno de bitácora][BIT01]
 * [Proxecto en Bricolabs][BRI01]
