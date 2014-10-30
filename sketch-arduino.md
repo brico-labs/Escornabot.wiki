@@ -65,15 +65,22 @@ Escornabot_ que abrirá en solapas todos of ficheiros de código.
 
 ![Apertura por sketchbook][SKE01]
 
-Para **compilar e cargar** o código no Arduino:
+Para **compilar** o código no Arduino:
 
  1. Asegúrate de que o tes conectado ao PC e escolle o porto de conexión en 
     **_Tools > Serial Port_**.
  2. Selecciona a placa Arduino que leva o teu Escornabot en **_Tools > Board_** 
     (probablemente _Arduino Pro Mini 5V ATmega328_).
- 3. Compila e carga o firmware en **_File > Upload_**.
+ 3. Compila o firmware en **_Sketch > Verify/Compile_**.
+ 4. Revisa as opcións hardware na solapa _Configuration.h_ coa axuda deste
+    outro documento: [_Configuración do código do Escornabot_][CON01].
+ 5. Carga o firmware en **_File > Upload_**.
 
-![Compilacióne e carga en Arduino][SKE02]
+![Compilación e carga en Arduino][SKE02]
+
+**Importante**: Segundo como teñas configurado o teu hardware Escornabot 
+(compoñentes e conexións), terás que revisar a configuración (punto 4.) 
+antes de cargar o firmware no _Arduino_ do teu _Escornabot_.
 
 
 [ZIP01]: #
@@ -82,3 +89,4 @@ Para **compilar e cargar** o código no Arduino:
 [GIT01]: http://github.com/brico-labs/Escornabot
 [SKE01]: https://farm8.staticflickr.com/7536/15043988164_e1ca5d4210_z.jpg
 [SKE02]: https://farm8.staticflickr.com/7536/15478579458_15372b7d01_z.jpg
+[CON01]: https://github.com/brico-labs/Escornabot/wiki/configuraci%C3%B3n-na-compilaci%C3%B3n-de-c%C3%B3digo
