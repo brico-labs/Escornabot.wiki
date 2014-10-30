@@ -17,7 +17,7 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 [BIT01]: bitacora
 [BOT01]: axuste-botons-analoxica
 [BRI01]: http://bricolabs.cc/wiki/index.php?title=Escornabot
-[CON01]: https://github.com/brico-labs/Escornabot/wiki/configuraci%C3%B3n-na-compilaci%C3%B3n-de-c%C3%B3digo
+[CON01]: opcions-hardware-no-codigo
 [ESC01]: https://github.com/brico-labs/Escornabot
 [HBR01]: conectar-hbridge
 [LIS01]: https://groups.google.com/forum/?hl=en#!aboutgroup/escornabot
