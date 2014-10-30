@@ -21,8 +21,8 @@ Descarga o pacote _Zip_ coa última versión  dispoñible dende [este
 sitio][ZIP01].
 
 Localiza no teu sistema o directorio 'sketchbook' onde a contorna Arduino
-garda os _sketches_. A configuración por omisión faino en -ToDo: buscar a ruta
-por omisión ~/Arduino/sketchbook ?-
+garda os _sketches_. A configuración por omisión faino en _~/sketchbook_ (no 
+teu directorio de usuario).
 
 Descomprime o arquivo Escornabot-X.Y.zip e move o directorio 'Escornabot'
 ao directorio 'sketches' do Arduino.
@@ -42,14 +42,14 @@ git clone http://github.com/brico-labs/Escornabot ~/Projects/Escornabot
 ```
 
 Localiza no teu sistema o directorio 'sketchbook' onde a contorna Arduino
-garda os _sketches_. A configuración por omisión faino en -ToDo: buscar a ruta
-por omisión ~/Arduino/sketchbook ?-
+garda os _sketches_. A configuración por omisión faino en _~/sketchbook_ (no
+teu directorio de usuario).
 
 Crea unha ligazón simbólica de nome 'Escornabot' no directorio 'sketchbook'
 que apunte ao directorio 'Arduino' do proxecto. Seguindo as rutas propostas:
 
 ```
-ln -s "~/Projects/Escornabot/Arduino" "~/Arduino/sketchbook/Escornabot"
+ln -s "~/Projects/Escornabot/Arduino" "~/sketchbook/Escornabot"
 ```
 
 Nota: se usas sistema privativo ou o sistema de arquivos non ten soporte para
