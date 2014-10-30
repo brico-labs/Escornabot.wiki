@@ -7,7 +7,7 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 * [Proxecto en Bricolabs][BRI01]
 * [Lista de correo][LIS01]
 
-## How-to
+## Manuais _How-to_
 
 * [Axustar a lectura dos botóns por entrada analóxica][BOT01]
 * [Conectar os motores H-Bridge ao Arduino][HBR01]
