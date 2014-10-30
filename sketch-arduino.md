@@ -91,4 +91,4 @@ antes de cargar o firmware no _Arduino_ do teu _Escornabot_.
 [FLI01]: https://www.flickr.com/photos/rafacouto/15043988164/
 [SKE02]: https://farm8.staticflickr.com/7536/15478579458_15372b7d01_z.jpg
 [FLI02]: https://www.flickr.com/photos/rafacouto/15478579458/
-[CON01]: https://github.com/brico-labs/Escornabot/wiki/configuraci%C3%B3n-na-compilaci%C3%B3n-de-c%C3%B3digo
+[CON01]: opcions-hardware-no-codigo
