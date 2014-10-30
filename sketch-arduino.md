@@ -63,7 +63,7 @@ Se tes seguido as instruccións, arranca o Arduino IDE (péchao primeiro se xa o
 tiñas aberto) e na opción de menú _File > Sketchbook_ aparecerá o -sketch
 Escornabot_ que abrirá en solapas todos of ficheiros de código.
 
-![Apertura por sketchbook][SKE01]
+[![Apertura por sketchbook][SKE01]][FLI01]
 
 Para **compilar** o código no Arduino:
 
@@ -76,7 +76,7 @@ Para **compilar** o código no Arduino:
     outro documento: [_Configuración do código do Escornabot_][CON01].
  5. Carga o firmware en **_File > Upload_**.
 
-![Compilación e carga en Arduino][SKE02]
+[![Compilación e carga en Arduino][SKE02]][FLI02]
 
 **Importante**: Segundo como teñas configurado o teu hardware Escornabot 
 (compoñentes e conexións), terás que revisar a configuración (punto 4.) 
@@ -88,5 +88,7 @@ antes de cargar o firmware no _Arduino_ do teu _Escornabot_.
 [SWL01]: http://gl.wikipedia.org/Software_Libre
 [GIT01]: http://github.com/brico-labs/Escornabot
 [SKE01]: https://farm8.staticflickr.com/7536/15043988164_e1ca5d4210_z.jpg
+[FLI01]: https://www.flickr.com/photos/rafacouto/15043988164/
 [SKE02]: https://farm8.staticflickr.com/7536/15478579458_15372b7d01_z.jpg
+[FLI02]: https://www.flickr.com/photos/rafacouto/15478579458/
 [CON01]: https://github.com/brico-labs/Escornabot/wiki/configuraci%C3%B3n-na-compilaci%C3%B3n-de-c%C3%B3digo
