@@ -1,4 +1,4 @@
-# Lista de materiais
+# Lista de materiais (BOM)
 
 Estes materiais son orientativos e para o modelo actualmente implementado. As ligazóns a productos son para facilitar o proceso de adquisición dos compoñentes, pero non implican que recomendemos unha tenda en particular, nós non temos nada que ver con ningunha :)
 
