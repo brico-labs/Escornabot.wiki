@@ -6,6 +6,8 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 * [Caderno de bitácora][BIT01]
 * [Proxecto en Bricolabs][BRI01]
 * [Lista de correo][LIS01]
+* [Lista de Materiais][BOM01]
+
 
 ## Manuais _How-to_
 
@@ -13,9 +15,10 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 * [Conectar os motores H-Bridge ao Arduino][HBR01]
 * [Descargar e compilar o firmware para Arduino][SKE01]
 * [Configurar as opcións hardware no código][CON01]
-* [Lista de Materiais] (https://github.com/brico-labs/Escornabot/wiki/Lista-de-materiais-%28BOM%29)
+
 
 [BIT01]: bitacora
+[BOM01]: lista-de-materiais-bom
 [BOT01]: axuste-botons-analoxica
 [BRI01]: http://bricolabs.cc/wiki/index.php?title=Escornabot
 [CON01]: opcions-hardware-no-codigo
