@@ -9,8 +9,10 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 | [Motores paso a paso, modelo 28BYJ-48 de 5V, cos seus correspondentes drivers de potencia ULN2003][1-MOT01] | 2 | 
 | [Arduino Pro Mini][1-ARD01] |  1 |
 | [Breadboard de 170 pts][1-BRE01] | 1 |
-| [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  1 | 
-| [Xogo de 24 parafusos de métrica 3 (M3) de 1 cm de longo, 14 porcas e arandelas][1-PAR01] |  1 | 
+| [Bridas de 98x2.5mm][1-BRI01] | 2 | 
+| [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  2 | 
+| [Portapilas R-6 AA 4 pilas][1-POR01] | 1 |
+| [Xogo de 30 parafusos de métrica 3 (M3) de 10 mm de longo, 18 porcas e 32 arandelas][1-PAR01] |  1 | 
 | [Xogo de pezas impresas][1-IMP01] | 1 | 
 | [Xuntas tóricas de 63x3 mm][1-XUN01] | 2 | 
 | [Xogo de cables con terminais macho-femia][1-CAB01] | 1 | 
@@ -18,9 +20,11 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 [1-ARD01]: http://www.ebay.com/itm/1Pcs-New-Mini-Pro-atmega328-5V-16M-Replace-ATmega128-Compatible-Nano-for-Arduino-/281382960721?pt=LH_DefaultDomain_0&hash=item4183bb3e51 
 [1-BOL01]: #
 [1-BRE01]: http://www.taydaelectronics.com/170-point-solder-less-plug-in-breadboard-black-arduino-proto-shield.html
+[1-BRI01]: #
 [1-IMP01]: https://github.com/xoan/Escornabot
 [1-MOT01]: http://www.ebay.com/itm/5V-Stepper-Motor-28BYJ-48-With-Drive-Test-Module-Board-ULN2003-5-Line-4-Phase-TE-/111290463313?pt=LH_DefaultDomain_2&hash=item19e96db451
 [1-PAR01]: #
+[1-POR01]: http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=999019610&cPath=975
 [1-XUN01]: #
 [1-CAB01]: http://www.taydaelectronics.com/premium-jumper-wires-female-male-200mm-pack-of-40.html
 
