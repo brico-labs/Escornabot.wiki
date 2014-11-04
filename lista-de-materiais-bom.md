@@ -5,7 +5,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 ## Protoloura:
 
 | Compoñente | Cantidade |
-|:---------- |:---------:| 
+|:---------- | ---------:| 
 | [Motores paso a paso, modelo 28BYJ-48 de 5V, cos seus correspondentes drivers de potencia ULN2003][1-MOT01] | 2 | 
 | [Arduino Pro Mini][1-ARD01] |  1 |
 | [Breadboard de 170 pts][1-BRE01] | 1 |
@@ -13,26 +13,47 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 | [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  2 | 
 | [Portapilas R-6 AA 4 pilas][1-POR01] | 1 |
 | [Xogo de 30 parafusos de métrica 3 (M3) de 10 mm de longo, 18 porcas e 32 arandelas][1-PAR01] |  1 | 
-| [Xogo de pezas impresas][1-IMP01] | 1 | 
 | [Xuntas tóricas de 63x3 mm][1-XUN01] | 2 | 
 | [Xogo de cables con terminais macho-femia][1-CAB01] | 1 | 
+
+| [Pezas impresas][1-IMP01] | Cantidade |
+|:---------- | ---------:| 
+| [BallCaster_14.5mm.stl][1-STL01] | 2 |
+| [Bracket_28BYJ-48.stl][1-STL02] | 2 |
+| [Bracket_4xAABatteryHolder.stl][1-STL03] | 1 |
+| [Bracket_Keypad-Left.stl][1-STL04] | 1 |
+| [Bracket_Keypad-Right.stl][1-STL05] | 1 |
+| [MainPlate.stl][1-STL06] | 1 |
+| [PlateSpacer_28mm.stl][1-STL07] | 2 |
+| [PlateSpacer_30mm.stl][1-STL08] | 2 |
+| [UnderPlate.stl][1-STL09] | 1 |
+| [Wheel_72mm.stl][1-STL10] | 2 |
 
 [1-ARD01]: http://www.ebay.com/itm/1Pcs-New-Mini-Pro-atmega328-5V-16M-Replace-ATmega128-Compatible-Nano-for-Arduino-/281382960721?pt=LH_DefaultDomain_0&hash=item4183bb3e51 
 [1-BOL01]: #
 [1-BRE01]: http://www.taydaelectronics.com/170-point-solder-less-plug-in-breadboard-black-arduino-proto-shield.html
 [1-BRI01]: #
-[1-IMP01]: https://github.com/xoan/Escornabot
+[1-IMP01]: https://github.com/xoan/Escornabot/tree/master/STL
 [1-MOT01]: http://www.ebay.com/itm/5V-Stepper-Motor-28BYJ-48-With-Drive-Test-Module-Board-ULN2003-5-Line-4-Phase-TE-/111290463313?pt=LH_DefaultDomain_2&hash=item19e96db451
 [1-PAR01]: #
 [1-POR01]: http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=999019610&cPath=975
 [1-XUN01]: #
 [1-CAB01]: http://www.taydaelectronics.com/premium-jumper-wires-female-male-200mm-pack-of-40.html
-
+[1-STL01]: https://github.com/xoan/Escornabot/blob/master/STL/BallCaster_14.5mm.stl
+[1-STL02]: https://github.com/xoan/Escornabot/blob/master/STL/Bracket_28BYJ-48.stl
+[1-STL03]: https://github.com/xoan/Escornabot/blob/master/STL/Bracket_4xAABatteryHolder.stl
+[1-STL04]: https://github.com/xoan/Escornabot/blob/master/STL/Bracket_Keypad-Left.stl
+[1-STL05]: https://github.com/xoan/Escornabot/blob/master/STL/Bracket_Keypad-Right.stl
+[1-STL06]: https://github.com/xoan/Escornabot/blob/master/STL/MainPlate.stl
+[1-STL07]: https://github.com/xoan/Escornabot/blob/master/STL/PlateSpacer_28mm.stl
+[1-STL08]: https://github.com/xoan/Escornabot/blob/master/STL/PlateSpacer_30mm.stl
+[1-STL09]: https://github.com/xoan/Escornabot/blob/master/STL/UnderPlate.stl
+[1-STL10]: https://github.com/xoan/Escornabot/blob/master/STL/Wheel_72mm.stl
 
 ## Botoneira:
 
 | Compoñente | Cantidade | 
-|:---------- |:---------:|
+|:---------- | ---------:|
 | [Placa de tiras (stripboard) de 94x53 mm][2-PLA01] | 1 |
 | [Pulsadores de 6x6 mm SPST-NO (pulsadores de catro patillas normalmente abertos)][2-PUL01] | 6 |
 | [Resistencias de 1KΩ. (1/4 de watio é suficiente)][2-RES01] | 7 |
