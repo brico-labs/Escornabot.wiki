@@ -9,10 +9,12 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 | [Motores paso a paso, modelo 28BYJ-48 de 5V, cos seus correspondentes drivers de potencia ULN2003][1-MOT01] | 2 | 
 | [Arduino Pro Mini][1-ARD01] |  1 |
 | [Breadboard de 170 pts][1-BRE01] | 1 |
-| [Bridas de 98x2.5mm][1-BRI01] | 2 | 
+| [Bridas de 98x2.5 mm][1-BRI01] | 2 | 
 | [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  2 | 
 | [Portapilas R-6 AA 4 pilas][1-POR01] | 1 |
-| [Xogo de 30 parafusos de métrica 3 (M3) de 10 mm de longo, 18 porcas e 32 arandelas][1-PAR01] |  1 | 
+| [Parafusos de métrica 3 (M3) de 10 mm de longo][1-PAR01] | 30 |
+| [Porcas de métrica 3 (M3)][1-POR02] | 18 |
+| [Arandelas de métrica 3 (M3)][1-ARA01] | 32 | 
 | [Xuntas tóricas de 63x3 mm][1-XUN01] | 2 | 
 | [Xogo de cables con terminais macho-femia][1-CAB01] | 1 | 
 
@@ -35,8 +37,10 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 [1-BRI01]: #
 [1-IMP01]: https://github.com/xoan/Escornabot/tree/master/STL
 [1-MOT01]: http://www.ebay.com/itm/5V-Stepper-Motor-28BYJ-48-With-Drive-Test-Module-Board-ULN2003-5-Line-4-Phase-TE-/111290463313?pt=LH_DefaultDomain_2&hash=item19e96db451
-[1-PAR01]: #
 [1-POR01]: http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=999019610&cPath=975
+[1-PAR01]: http://www.rationalstock.es/fijacion/es/tornillo-din-912-de-cabeza-cilindrica-con-hueco-hexagonal--de-acero-inoxidable-a2-y-rosca-metrica-/20401000003/0/
+[1-POR02]: http://www.rationalstock.es/fijacion/es/tuerca-din-934-hexagonal--de-acero-y-rosca-metrica-/20450500001/0/
+[1-ARA01]: http://www.rationalstock.es/fijacion/es/arandela-din-125-1-b-plana-biselada--de-acero-/20500500001/0/
 [1-XUN01]: #
 [1-CAB01]: http://www.taydaelectronics.com/premium-jumper-wires-female-male-200mm-pack-of-40.html
 [1-STL01]: https://github.com/xoan/Escornabot/blob/master/STL/BallCaster_14.5mm.stl
