@@ -17,15 +17,20 @@ descargar e listo (recomendada para noveis).
 
 ### Sketch Arduino en formato zip
 
-Descarga o pacote _Zip_ coa última versión  dispoñible dende [este
+Descarga o pacote _tar.gz_ ou _Zip_ coa última versión  dispoñible dende [este
 sitio][ZIP01].
 
 Localiza no teu sistema o directorio 'sketchbook' onde a contorna Arduino
 garda os _sketches_. A configuración por omisión faino en _~/sketchbook_ (no 
 teu directorio de usuario).
 
-Descomprime o arquivo Escornabot-X.Y.zip e move o directorio 'Escornabot'
+Descomprime o arquivo Escornabot-X.Y.tar.gz e move o directorio 'Escornabot'
 ao directorio 'sketches' do Arduino.
+
+```
+tar xzvf Escornabot-X.Y.tar.gz -C /tmp
+mv /tmp/Escornabot-X.Y/Arduino ~/sketchbook/Escornabot
+```
 
 
 ### Instalación dende Github
@@ -83,7 +88,7 @@ Para **compilar** o código no Arduino:
 antes de cargar o firmware no _Arduino_ do teu _Escornabot_.
 
 
-[ZIP01]: #
+[ZIP01]: https://github.com/brico-labs/Escornabot/releases
 [ARD01]: http://www.arduino.cc/download
 [SWL01]: http://gl.wikipedia.org/Software_Libre
 [GIT01]: http://github.com/brico-labs/Escornabot
