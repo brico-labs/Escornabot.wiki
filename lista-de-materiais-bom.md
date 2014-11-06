@@ -37,7 +37,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 [1-BRE01]: http://www.taydaelectronics.com/170-point-solder-less-plug-in-breadboard-black-arduino-proto-shield.html
 [1-BRI01]: #
 [1-IMP01]: https://github.com/xoan/Escornabot/tree/master/STL
-[1-MOT01]: http://www.ebay.com/itm/5V-Stepper-Motor-28BYJ-48-With-Drive-Test-Module-Board-ULN2003-5-Line-4-Phase-TE-/111290463313?pt=LH_DefaultDomain_2&hash=item19e96db451
+[1-MOT01]: http://www.ebay.com/itm/111290463313
 [1-POR01]: http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=999019610&cPath=975
 [1-PAR01]: http://www.rationalstock.es/fijacion/es/tornillo-din-912-de-cabeza-cilindrica-con-hueco-hexagonal--de-acero-inoxidable-a2-y-rosca-metrica-/20401000003/0/
 [1-POR02]: http://www.rationalstock.es/fijacion/es/tuerca-din-934-hexagonal--de-acero-y-rosca-metrica-/20450500001/0/
