@@ -3,9 +3,13 @@ Documentación Escornabot
 
 Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01].
 
+## Ligazóns de interese
+
+* [Soporte Escornabot (non garantido;)][SOP01]
 * [Caderno de bitácora][BIT01]
 * [Proxecto en Bricolabs][BRI01]
 * [Lista de correo][LIS01]
+* [Twitter @escornabot][TWI01]
 * [Lista de Materiais][BOM01]
 
 
@@ -26,3 +30,5 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 [HBR01]: conectar-hbridge
 [LIS01]: https://groups.google.com/forum/?hl=en#!aboutgroup/escornabot
 [SKE01]: sketch-arduino
+[SOP01]: https://github.com/brico-labs/Escornabot/issues
+[TWI01]: https://twitter.com/escornabot
