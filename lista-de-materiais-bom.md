@@ -7,7 +7,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 | Compoñente | Cantidade |
 |:---------- | ---------:| 
 | [Motores paso a paso, modelo 28BYJ-48 de 5V, cos seus correspondentes drivers de potencia ULN2003][1-MOT01] | 2 | 
-| [Arduino Pro Mini][1-ARD01] (ou [compatible][1-ARD02]) |  1 |
+| [Arduino Pro Mini][1-ARD01], [Arduino Micro][1-ARD03] (ou [compatible][1-ARD02]) |  1 |
 | [Breadboard de 170 pts][1-BRE01] | 1 |
 | [Bridas de 98x2.5 mm][1-BRI01] | 2 | 
 | [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  2 | 
@@ -33,6 +33,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 
 [1-ARD01]: https://www.sparkfun.com/products/11113
 [1-ARD02]: http://www.ebay.com/itm/230795578198
+[1-ARD03]:http://arduino.cc/en/Main/arduinoBoardMicro
 [1-BOL01]: #
 [1-BRE01]: http://www.taydaelectronics.com/170-point-solder-less-plug-in-breadboard-black-arduino-proto-shield.html
 [1-BRI01]: #
