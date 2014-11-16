@@ -9,6 +9,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 | [Motores paso a paso, modelo 28BYJ-48 de 5V, cos seus correspondentes drivers de potencia ULN2003][1-MOT01] | 2 | 
 | [Arduino Pro Mini][1-ARD01], [Arduino Micro][1-ARD03] (ou [compatible][1-ARD02]) |  1 |
 | [Breadboard de 170 pts][1-BRE01] | 1 |
+| [Zoador][1-ZOA01] | 1 |
 | [Bridas de 98x2.5 mm][1-BRI01] | 2 | 
 | [Bola de aceiro ou canica de 14.5 mm de diámetro][1-BOL01] |  2 | 
 | [Portapilas R-6 AA 4 pilas][1-POR01] | 1 |
@@ -40,6 +41,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 [1-IMP01]: https://github.com/xoan/Escornabot/tree/master/STL
 [1-MOT01]: http://www.ebay.com/itm/111290463313
 [1-POR01]: http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=999019610&cPath=975
+[1-ZOA01]: http://www.ebay.com/itm/1pcs-5v-Active-Buzzer-Continous-Beep-/131291638713?pt=LH_DefaultDomain_0&hash=item1e91976bb9
 [1-PAR01]: http://www.rationalstock.es/fijacion/es/tornillo-din-912-de-cabeza-cilindrica-con-hueco-hexagonal--de-acero-inoxidable-a2-y-rosca-metrica-/20401000003/0/
 [1-POR02]: http://www.rationalstock.es/fijacion/es/tuerca-din-934-hexagonal--de-acero-y-rosca-metrica-/20450500001/0/
 [1-ARA01]: http://www.rationalstock.es/fijacion/es/arandela-din-125-1-b-plana-biselada--de-acero-/20500500001/0/
