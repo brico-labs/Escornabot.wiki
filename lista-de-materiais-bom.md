@@ -79,7 +79,7 @@ Estes materiais son orientativos e para o modelo actualmente implementado. As li
 
 ##Custe:
 Como en todo proxecto de Hardware Libre, o custe total do kit de Escornabot é moi variable. Dependendo de se compras as pezas ao lonxano oriente grazas a internet, as buscas na túa tenda de electrónica de confianza, ou as reutilizas doutros proxectos que teñas polo trasteiro, o Escornabot pode ser moi barato ou un pouco máis caro.
-Por dar unha orientación, se non compras pezas oficiais, tes impresora 3D a man e moita paciencia para agardar polas partes que veñen de China, calculamos que o material para un Escornabot pode saír por uns 16 €.
+Por dar unha orientación, se non compras pezas oficiais, tes impresora 3D a man e moita paciencia para agardar polas partes que veñen de China, calculamos que o material para un Escornabot pode saír por uns 18 €.
 Se compras partes oficiais, vas a túa tenda electrónica de confianza e tes que recorrer a un servizo de impresión 3D externo, pode que o custe se duplique ou triplique.
 ##Montaxe:
 Dependendo da túa práctica e coñecementos a montaxe dun Escornabot pódeche levar entre unhas poucas horas e un tempo indefinido. O ensamblado da estructura é sinxelo e ten pouca perda, a botoneira require pouca soldadura e non moi complexa, pero certa experiencia é necesaria para montala. As conexións de compoñentes electrónicas non son moitas pero, se nunca fixeches nada de electrónica ou arduino, poden ser un pouco avanzadas para comezar. A impresión das pezas pode durar unhas 4:30 horas, dependendo da impresora utilizada.
