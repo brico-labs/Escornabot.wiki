@@ -15,6 +15,7 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 
 ## Manuais _How-to_
 
+* [Guías de montaxe da versión "Placidus"][GMT01]
 * [Axustar a lectura dos botóns por entrada analóxica][BOT01]
 * [Conectar os motores H-Bridge ao Arduino][HBR01]
 * [Descargar e compilar o firmware para Arduino][SKE01]
@@ -32,3 +33,4 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 [SKE01]: sketch-arduino
 [SOP01]: https://github.com/brico-labs/Escornabot/issues
 [TWI01]: https://twitter.com/escornabot
+[GMT01]: Guías-de-montaxe-escornabot-"placidus"
