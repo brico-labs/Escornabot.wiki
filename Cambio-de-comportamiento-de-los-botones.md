@@ -1,0 +1,6 @@
+Aunque contamos con desarrollar una manera más "elegante" de cambiar el comportamiento de los botones de tu escornabot, ya puedes hacer que tu robot responda de manera diferente a la prefijada... te explicamos como.
+## Cambiar el avance y retroceso:
+Para cambiar la distancia que el escornabot avanza o retrocede en cada paso adelante y atrás, hay que modificar los pasos que vienen configurados en el archivo _configuration.h_. Concretamente, tienes que buscar la línea
+`#define STEPPERS_LINE_STEPS 3488` y cambiar ese 3488 que son los pasos que se corresponden con un avance de 20 cm por el valor que tu quieras. La manera más sencilla de calcularlo es emplear una regla de proporcionalidad, por ejemplo, si queremos que avance 15 cm. (15/20)x3488=**2616** sería el nuevo valor a poner en el archivo de configuración.
+##Cambiar el giro:
+El proceso es muy similar al anterior, esta vez tienes que buscar la línea `#define STEPPERS_TURN_STEPS 1460` y aplicar la regla de proporcionalidad al giro, por ejemplo, para giros de 45º: (45/90)*1460=**730** , que sería el número de pasos que se corresponden con el ángulo de giro que buscábamos.
