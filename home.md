@@ -16,15 +16,17 @@ Aquí atoparás manuais e outra información para o [proxecto Escornabot][ESC01]
 ## Manuais _How-to_
 
 * [Guías de montaxe da versión "Placidus"][GMT01]
+* [Esquemas botonera][BOT02]
 * [Axustar a lectura dos botóns por entrada analóxica][BOT01]
-* [Conectar os motores H-Bridge ao Arduino][HBR01]
 * [Descargar e compilar o firmware para Arduino][SKE01]
 * [Configurar as opcións hardware no código][CON01]
+* [Conectar os motores H-Bridge ao Arduino][HBR01]
 
 
 [BIT01]: bitacora
 [BOM01]: lista-de-materiais-bom
 [BOT01]: axuste-botons-analoxica
+[BOT02]: https://github.com/brico-labs/Escornabot/tree/master/Hardware/botoneira
 [BRI01]: http://bricolabs.cc/wiki/index.php?title=Escornabot
 [CON01]: opcions-hardware-no-codigo
 [ESC01]: https://github.com/brico-labs/Escornabot
